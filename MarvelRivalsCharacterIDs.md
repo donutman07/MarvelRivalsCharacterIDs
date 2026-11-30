@@ -763,7 +763,7 @@
 | | | 1068007 | X-FORCE |
 | | | 1068008 | HOPE SOARED |
 | 1069 | DOOM | | |
-| 1070 | Forge | | | 
+| 1070 | Dazzler | | | 
 | 1071 | Dracula | | |
 | 1057 | Professor X (Old) | | |
 | 1058 | Jia Jing (Old) | | | 
@@ -776,6 +776,7 @@
 | 1067 | Armor (Old) | | | 
 | 1068 | Hive (Old) | | | 
 | 1069 | White Fox (Old) | | |
+| 1070 | Forge (Old) | | | 
 | 1071 | Amaranth (Old | | |
 | 4016 | Galacta Bot | | |
 | 4017 | Galacta | 4017500 | Rivals' Day 2025 |
