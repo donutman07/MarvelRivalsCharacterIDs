@@ -32,6 +32,9 @@
 | | | 1015800 | MARVEL TŌKON: FIGHTING SOULS |
 | | | 1015802 | SACRED SKIES |
 | | | 1015804 | CRIMSON CLOUDS |
+| | | 1015002 | SAPPHIRE STORM |
+| | | 1015004 | ROSE QUARTZ |
+| | | 1015005 | BLACK SPINEL |
 | 1016 | Loki | 1016100 | Frost Giant |
 | | | 1016101 | IGNITE Loki (2025) |
 | | | 1016300 | Shin Sagi-Shi |
@@ -62,6 +65,9 @@
 | | | 1017503 | Future Foundation (Alt.) |
 | | | 1017504 | Indigo Inferno |
 | | | 1017800 | The Fantastic Four: First Steps |
+| | | 1017002 | CHRONAL FLARE |
+| | | 1017004 | CERULEAN CYCLE |
+| | | 1017005 | MAGENTA MOMENT |
 | 1018 | Doctor Strange | 1018100 | Master of Black Magic |
 | | | 1018101 | Astral Wanderer |
 | | | 1018300 | Sorcerer Immortal | 
@@ -186,6 +192,7 @@
 | | | 1026501 | Damisa-Sarki |
 | | | 1026502 | King of Wakanda |
 | | | 1026800 | AVENGERS: INFINITY WAR |
+| | | 1026005 | SUBLIME SOVEREIGN |
 | 1027 | Groot | 1027100 | ABIES ALGAE |
 | | | 1027301 | YGGROOT |
 | | | 1027302 | Holiday Happiness | 
@@ -229,6 +236,9 @@
 | | | 1029506 | LAVENDER LIMBO |
 | | | 1029507 | BLUE BREAKER |
 | | | 1029508 | SUNSET SURF |
+| | | 1029002 | AMETHYST ABYSS |
+| | | 1029004 | AMBER ARCANA |
+| | | 1029005 | VERDANT VORTEX |
 | 1030 | Moon Knight | 1030100 | Golden Moonlight |
 | | | 1030101 | Blood Moon Knight |
 | | | 1030300 | Lunar General |
@@ -242,6 +252,7 @@
 | | | 1030800 | Fist Of Vengeance |
 | | | 1030801 | Moon Knight Mech |
 | | | 1030002 | MOONJACK HACKER |
+| | | 1030004 | WILL OF GALACTA |
 | 1031 | Luna Snow | 1031100 | MINTY BEATS |
 | | | 1031300 | Shining Star |
 | | | 1031301 | Mirae 2099 |
@@ -354,6 +365,7 @@
 | | | 1037501 | King Magnus |
 | | | 1037502 | SEAT OF AUTUMN |
 | | | 1037503 | UNTAMED OVERLORD |
+| | | 1037005 | SUBLIME MASTER |
 | 1038 | Scarlet Witch | 1038100 | WHITE WITCH |
 | | | 1038101 | NYX WEAVER |
 | | | 1038102 | WILL OF GALACTA |
@@ -394,6 +406,7 @@
 | | | 1039509 | THE AVENGERS |
 | | | 1039510 | KING THOR |
 | | | 1039800 | Thor: Love and Thunder |
+| | | 1039007 | SUBLIME HERALD |
 | 1040 | Mr. Fantastic | 1040100 | First Family |
 | | | 1040101 | WILL OF GALACTA |
 | | | 1040102 | RED-Y 4 ACTION |
@@ -452,6 +465,7 @@
 | | | 1043501 | King of Spartax |
 | | | 1043502 | Starlit Outlaw |
 | | | 1043800 | Guardians of the Galaxy Vol. 3 |
+| | | 1043002 | GAME-LORD |
 | 1044 | Blade | 1044100 | Daybreak |
 | | | 1044101 | WILL OF GALACTA |
 | | | 1044102 | Emerald Blade |
@@ -760,6 +774,7 @@
 | | | 1067101 | GODS' GRAVEYARD |
 | | | 1067300 | DIVINE DESTROYER | 
 | 1068 | Nightcrawler | 1068002 | STEADFAST SWORDSMAN |
+| | | 1068005 | AURORA TWILIGHT |
 | | | 1068007 | X-FORCE |
 | | | 1068008 | HOPE SOARED |
 | 1069 | DOOM | | |
