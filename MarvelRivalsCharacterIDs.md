@@ -192,6 +192,7 @@
 | | | 1026501 | Damisa-Sarki |
 | | | 1026502 | King of Wakanda |
 | | | 1026800 | AVENGERS: INFINITY WAR |
+| | | 1026002 | POLAR PANTHER |
 | | | 1026005 | SUBLIME SOVEREIGN |
 | 1027 | Groot | 1027100 | ABIES ALGAE |
 | | | 1027301 | YGGROOT |
@@ -300,6 +301,9 @@
 | | | 1033505 | GOLDEN GOSSAMER |
 | | | 1033506 | TOXIC TRACE |
 | | | 1033800 | White Suit |
+| | | 1033003 | FROSTBITE FAIRY |
+| | | 1033004 | BLUEBELL BLIZZARD | 
+| | | 1033005 | LILAC LULLABY |
 | | | 1033006 | IGNITE · BLACK WIDOW (2026) |
 | 1034 | Iron Man | 1034100 | ARMOR MODEL 42 |
 | | | 1034300 | Blood Edge Armor | 
@@ -351,6 +355,7 @@
 | | | 1036801 | MARVEL COSMIC INVASION |
 | | | 1036802 | SPIDER-MAN: BRAND NEW DAY |
 | | | 1036803 | WORTHY SPIDER-MAN
+| | | 1036002 | WINTER NEIGHBOR |
 | 1037 | Magneto | 1037100 | UNCANNY BLACKSTEEL |
 | | | 1037101 | WILL OF GALACTA |
 | | | 1037102 | BLACK & GOLD |
@@ -755,6 +760,9 @@
 | | | 1064301 | VIRIDIAN VIBES |
 | | | 1064302 | BLUE BREEZES |
 | | | 1064500 | MIDNIGHT MUTANT |
+| | | 1064002 | SNOWY SPARKLER |
+| | | 1064005 | GINGERBREAD GLOW |
+| | | 1064006 | STARLIGHT SPARK | 
 | 1065 | Rogue | 1065100 | Queen's Defense |
 | | | 1065101 | SEARING SPELLSTRIPE |
 | | | 1065102 | WILL OF GALACTA |
@@ -766,6 +774,7 @@
 | | | 1065503 | HIGH NOON |
 | | | 1065800 | X-MEN '97 SEASON 2 |
 | | | 1065801 | SLUMBER SUGAH
+| | | 1065002 | JINGLE BELLE |
 | 1066 | The Hood | 1066100 | OBLIVION'S WHISPER |
 | | | 1066101 | SAPPHIRE SANDS |
 | | | 1066300 | ASTRAL OBLIVION |
@@ -773,13 +782,16 @@
 | 1067 | Gorr | 1067100 | BLUE REQUIEM | 
 | | | 1067101 | GODS' GRAVEYARD |
 | | | 1067300 | DIVINE DESTROYER | 
+| | | 1067002 | HOLIDAY HORROR | 
 | 1068 | Nightcrawler | 1068002 | STEADFAST SWORDSMAN |
 | | | 1068005 | AURORA TWILIGHT |
 | | | 1068007 | X-FORCE |
 | | | 1068008 | HOPE SOARED |
 | 1069 | DOOM | | |
 | 1070 | Dazzler | | | 
-| 1071 | Dracula | | |
+| 1071 | Dracula | 1071002 | LORD OF THE DAMNED  |
+| | | 1071004 | IMMORTAL SCOURGE |
+| | | 1071005 | CRIMSON COUNT | 
 | 1057 | Professor X (Old) | | |
 | 1058 | Jia Jing (Old) | | | 
 | 1059 | Paste Pot Pete (Old) | | |
@@ -851,13 +863,14 @@
 | 4084 | UltronTrackedBomber | | |
 | 4085 | UltronEyeElite | | |
 | 4301 | Thanos | | | 
+| 4302 | ChitauriSoldier | | | 
+| 4303 | Outrider | | | 
+| 4304 | Sakaaran | | |
+| 4305 | ChitauriGorilla | | |
 | 9501 | Hero Zero | | |
 | 9999 | Hero Zero | | |
 | ???? | Upcoming Characters | | | 
 | ???? | Captain Marvel | | | 
-| ???? | Doctor Doom | | |
-| ???? | Gorr The God Butcher |
 | ???? | Hit-Monkey | | | 
-| ???? | The Hood | | | 
 | ???? | Valkyrie | | | 
 | ???? | M.O.D.O.K. | | |
