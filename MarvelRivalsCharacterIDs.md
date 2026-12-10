@@ -807,6 +807,7 @@
 | 1071 | Amaranth (Old | | |
 | 4016 | Galacta Bot | | |
 | 4017 | Galacta | 4017500 | Rivals' Day 2025 |
+| | | 4017002 | RIVALS' DAY 2026 | 
 | 4018 | Galacta Bot (Large) | | |
 | 4019 | Ultron Bot | | |
 | 4020 | Zombie Asian Female | | |
