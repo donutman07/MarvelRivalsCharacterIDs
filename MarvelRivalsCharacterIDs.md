@@ -130,6 +130,7 @@
 | | | 1022506 | ASTRAL AEGIS |
 | | | 1022801 | Avengers: Infinity War | 
 | | | 1022802 | Captain America: The Winter Soldier |
+| | | 1022002 | AVENGERS: DOOMSDAY |
 | 1023 | Rocket Raccoon | 1023100 | Rocky |
 | | | 1023101 | Will of Galacta |
 | | | 1023300 | Bounty Hunter | 
@@ -370,6 +371,7 @@
 | | | 1037501 | King Magnus |
 | | | 1037502 | SEAT OF AUTUMN |
 | | | 1037503 | UNTAMED OVERLORD |
+| | | 1037003 | AVENGERS: DOOMSDAY |
 | | | 1037005 | SUBLIME MASTER |
 | 1038 | Scarlet Witch | 1038100 | WHITE WITCH |
 | | | 1038101 | NYX WEAVER |
@@ -411,6 +413,7 @@
 | | | 1039509 | THE AVENGERS |
 | | | 1039510 | KING THOR |
 | | | 1039800 | Thor: Love and Thunder |
+| | | 1039002 | AVENGERS: DOOMSDAY |
 | | | 1039007 | SUBLIME HERALD |
 | 1040 | Mr. Fantastic | 1040100 | First Family |
 | | | 1040101 | WILL OF GALACTA |
@@ -442,6 +445,7 @@
 | | | 1041503 | Bucky |
 | | | 1041800 | Thunderbolts* |
 | | | 1041802 | CAPTAIN AMERICA: THE WINTER SOLDIER |
+| | | 1041002 | AVENGERS: DOOMSDAY |
 | 1042 | Peni Parker | 1042100 | OLIVE SKIMMER |
 | | | 1042101 | Blue Tarantula | 
 | | | 1042300 | Yatsukahagi |
@@ -708,6 +712,7 @@
 | | | 1058801 | VERSATILE VALET |
 | | | 1058802 | PHAGE PALETTE |
 | | | 1058803 | MATCHA MAID |
+| | | 1058002 | AVENGERS: DOOMSDAY |
 | 1059 | Elsa Bloodstone | 1059100 | APEX HUNTRESS |
 | | | 1059101 | ICY EDGE |
 | | | 1059102 | WILL OF GALACTA |
@@ -754,6 +759,7 @@
 | | | 1063300 | ELEGANT EYE |
 | | | 1063301 | PHOENIX CYCLOPS |
 | | | 1063500 | WEAPON M |
+| | | 1063002 | AVENGERS: DOOMSDAY |
 | 1064 | Jubilee | 1064100 | COOL COMBUSTION |
 | | | 1064101 | CRIMSON CROWN |
 | | | 1064300 | VAMPY JAMMIES |
@@ -784,6 +790,7 @@
 | | | 1067300 | DIVINE DESTROYER | 
 | | | 1067002 | HOLIDAY HORROR | 
 | 1068 | Nightcrawler | 1068002 | STEADFAST SWORDSMAN |
+| | | 1068003 | AVENGERS: DOOMSDAY | 
 | | | 1068005 | AURORA TWILIGHT |
 | | | 1068007 | X-FORCE |
 | | | 1068008 | HOPE SOARED |
@@ -868,6 +875,15 @@
 | 4303 | Outrider | | | 
 | 4304 | Sakaaran | | |
 | 4305 | ChitauriGorilla | | |
+| 4401 | SENTINEL |
+| 4402 | DOCTOR DOOM |
+| 4403 | Unnamed Zombie Man |
+| 4404 | Doom Witch* |
+| 4405 | Unnamed with Horse |
+| 4406 | ??? |
+| 4407 | Doom Witch 2* |
+| 4408 | Has "ShadowClone" |
+| 4009 | Doom Witch 3* |
 | 9501 | Hero Zero | | |
 | 9999 | Hero Zero | | |
 | ???? | Upcoming Characters | | | 
